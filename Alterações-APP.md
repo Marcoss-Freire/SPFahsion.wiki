@@ -1,5 +1,5 @@
-## Navegação das telas
-<p align="justify"> Neste bimestre utilizou-se os conceito de criação de classe e objeto para fazer a transferência de dados entre a tela de eventos e sobre os eventos.</a>
+## Intents e URIs
+<p align="justify"> Nesse bismetre tivemos que tirar funcionalidades iniciais do projeto, pois necesitavam de conceitos mais complexos. Pensando nisso, é mostrado uma descução do look e o usuário é encaminhado para saber mais sobre a coleção. O quiz que seria interno, foi decido encaminhar para um quiz externo.</a>
 
 ## Funcionamento do APP (atualizado)
 
