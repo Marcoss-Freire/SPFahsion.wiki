@@ -3,5 +3,5 @@
 
 ## Funcionamento do APP (atualizado)
 
-https://github.com/Marcoss-Freire/SPFahsion/assets/128001916/fde2f7bd-ad06-4ae5-a51a-a65f6a5fdc18
+https://github.com/user-attachments/assets/0916f87c-2b17-430a-ae67-9cb38ad2b5fc
 
